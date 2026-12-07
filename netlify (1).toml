@@ -1,0 +1,3 @@
+[build]
+  publish = "crystal"
+  functions = "crystal/netlify/functions"
